@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT 2</title>
+    <style>
+
+.container{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    grid-template-rows:80px 400px 80px;
+    grid-template-areas:
+    "header header"
+    "sidebar content"
+    "footer footer";
+    gap:10px;
+}
+
+.header{
+    grid-area:header;
+    background:skyblue;
+    text-align:center;
+    padding:20px;
+}
+
+.sidebar{
+    grid-area:sidebar;
+    background:lightgreen;
+    padding:20px;
+}
+
+.content{
+    grid-area:content;
+    background:lightyellow;
+    padding:20px;
+}
+
+.footer{
+    grid-area:footer;
+    background:lightpink;
+    text-align:center;
+    padding:20px;
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+.container{
+    grid-template-columns:1fr;
+    grid-template-areas:
+    "header"
+    "sidebar"
+    "content"
+    "footer";
+}
+
+}
+
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+<h2>Admin Dashboard</h2>
+</div>
+
+<div class="sidebar">
+<h3>Navigation</h3>
+Dashboard<br><br>
+Users<br><br>
+Reports<br><br>
+Orders<br><br>
+Settings
+</div>
+
+<div class="content">
+<h2>Analytics</h2>
+
+<p>Total Users : 250</p>
+<p>Total Orders : 180</p>
+<p>Total Sales : ₹1,50,000</p>
+<p>Monthly Revenue : ₹50,000</p>
+
+</div>
+
+<div class="footer">
+Copyright © 2026
+</div>
+
+</div>
+    
+</body>
+</html>

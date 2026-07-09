@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT 1</title>
+    <style>
+body{
+    margin:0;
+}
+.container{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    grid-template-rows:80px 400px 80px;
+    grid-template-areas:
+    "header header"
+    "sidebar content"
+    "footer footer";
+    gap:10px;
+}
+
+.sidebar{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 100vh;
+    background-color: lightgreen;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.content{
+    grid-area: content;
+    padding: 10px;
+    background-color: lightyellow;
+
+    
+}
+
+.header{
+    grid-area:header;
+    background:skyblue;
+    text-align:center;
+    padding:20px;
+}
+
+.footer{
+    grid-area: footer;
+    background-color: lightcoral;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+
+</head>
+<body>
+    <div class="container">
+
+<div class="header">
+<h2>My Website</h2>
+</div>
+
+<div class="sidebar">
+<h3>Menu</h3>
+<ul>
+<li>Home</li>
+<li>About</li>
+<li>Services</li>
+<li>Gallery</li>
+<li>Contact</li>
+</ul>
+</div>
+
+<div class="content">
+<h2>Welcome</h2>
+<p>This is my website layout template.</p>
+
+<h3>Our Services</h3>
+<p>Web Design, HTML, CSS and Responsive Layout.</p>
+
+<h3>Latest News</h3>
+<p>Welcome to our website.</p>
+</div>
+
+<div class="footer">
+Copyright © 2026
+</div>
+
+</div>
+
+</body>
+</html>

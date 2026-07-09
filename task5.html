@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK 5</title>
+    <style>
+        .container {
+            display: grid;
+            gap: 5px;
+            grid-template-columns: 200px 1fr;
+            grid-template-rows: 80px 300px 80px;
+            grid-template-areas: 
+                  "header header"
+                  "sidebar content"
+                  "footer footer"
+            
+        }
+        .header {
+            grid-area: header;
+            background-color: aqua;
+            text-align: center;
+            padding: 20px;
+
+        }
+        .sidebar {
+            grid-area: sidebar;
+            background-color: rgb(148, 57, 233);
+            text-align: center;
+            padding: 20px;
+        }
+        .content {
+            grid-area: content;
+            background-color: rgb(209, 252, 140);
+            text-align: center;
+            padding: 20px;
+        }
+        .footer {
+            grid-area: footer;
+            background-color: rgb(250, 123, 193);
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">Header</div>
+        <div class="sidebar">Sidebar</div>
+        <div class="content">Content</div>
+        <div class="footer">Footer</div>
+        
+    </div>
+    
+    
+</body>
+</html>

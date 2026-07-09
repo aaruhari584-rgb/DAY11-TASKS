@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT 4</title>
+    <style>
+
+body{
+    margin:0;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    grid-template-rows:80px 1fr 60px;
+    grid-template-areas:
+    "header header"
+    "sidebar content"
+    "footer footer";
+    min-height:100vh;
+}
+
+.header{
+    grid-area:header;
+    background:lightblue;
+    text-align:center;
+    padding:20px;
+}
+
+.sidebar{
+    grid-area:sidebar;
+    background:lightgreen;
+    padding:20px;
+}
+
+.content{
+    grid-area:content;
+    background:lightyellow;
+    padding:20px;
+}
+
+.footer{
+    grid-area:footer;
+    background:pink;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+<body>
+    <div class="container">
+
+<div class="header">
+<h2>Aaru Hari</h2>
+</div>
+
+<div class="sidebar">
+<h3>Skills</h3>
+<p>HTML</p>
+<p>CSS</p>
+<p>Python</p>
+
+<h3>Social Links</h3>
+<p>GitHub</p>
+<p>LinkedIn</p>
+</div>
+
+<div class="content">
+<h2>My Projects</h2>
+<p>Project 1 - Website Layout</p>
+<p>Project 2 - Admin Dashboard</p>
+<p>Project 3 - E-Commerce Layout</p>
+<p>Project 4 - Portfolio Website</p>
+</div>
+
+<div class="footer">
+<p>Contact: aaruhari@email.com | +91 9876543210</p>
+</div>
+
+</div>
+
+</body>
+</html>

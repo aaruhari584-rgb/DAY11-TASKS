@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK 3</title>
+    <style>
+        .container { 
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 100px 200px;
+            gap: 10px;
+            grid-template-areas: 
+               "left right"
+                "left right"
+            
+        }
+        .right {
+             grid-area: right;
+            background-color: rgb(123, 157, 250);
+            text-align: center;
+            padding: 20px;
+        }
+        .left {
+             grid-area: left;
+            background-color: rgb(250, 123, 193);
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="right"></div>
+            <div class="left"></div>
+        
+    </div>
+    
+</body>
+</html>
